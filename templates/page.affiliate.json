@@ -1,0 +1,54 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "smarketly_sections": {
+      "type": "smk_blocks",
+      "settings": {}
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "narrow": false,
+        "padding_top": 68,
+        "padding_bottom": 72
+      }
+    },
+    "1734723089b0001349": {
+      "type": "apps",
+      "blocks": {
+        "uppromote_affiliate_registration_form_RDhipE": {
+          "type": "shopify://apps/uppromote-affiliate/blocks/registration-form/64c32457-930d-4cb9-9641-e24c0d9cf1f4",
+          "settings": {
+            "section_width": 100,
+            "border_radius": 4,
+            "top_margin": 20,
+            "bottom_margin": 4
+          }
+        }
+      },
+      "block_order": [
+        "uppromote_affiliate_registration_form_RDhipE"
+      ],
+      "settings": {
+        "include_margins": true,
+        "show_divider": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "smarketly_sections",
+    "main",
+    "1734723089b0001349"
+  ]
+}

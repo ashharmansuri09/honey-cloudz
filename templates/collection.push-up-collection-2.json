@@ -1,0 +1,831 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "disabled": true,
+      "settings": {
+        "heading_size": "h1",
+        "show_description": false,
+        "show_image": false,
+        "apply_overlay": false,
+        "image_position": "center center",
+        "image_ratio": "400px",
+        "text_alignment": "center",
+        "mobile_text_alignment": "center",
+        "mobile_image_ratio": "250px",
+        "show_text_below": false,
+        "padding_top": 64,
+        "padding_bottom": 0
+      }
+    },
+    "smarketly_sections": {
+      "type": "smk_collection_blocks",
+      "blocks": {
+        "smk_text_block_CJDAdP": {
+          "type": "smk_text_block",
+          "settings": {
+            "show_section": true,
+            "feature_collection": "",
+            "top_offset": "normal",
+            "fullwidth": false,
+            "text1": "Push Up Bra Inserts",
+            "text2": "",
+            "text3": "Looking for help with lift, enhancement, and adding a touch of magic to your curves? Look no further than our incredible selection of push-up bra inserts! Crafted with comfort and confidence in mind, these inserts are designed to give you the cleavage and bustline you've always dreamed of. Honey Cloudz push up bra inserts come in two classic styles to suit your unique needs:",
+            "text1_align": "center",
+            "text2_align": "center",
+            "text3_align": "left",
+            "bg_color": "#ffffff",
+            "text1_color": "#191919",
+            "text2_color": "#191919",
+            "text3_color": "#191919",
+            "title_font_size": 36,
+            "title_line_height": 44,
+            "title_font_weight": 500,
+            "subtitle_font_size": 16,
+            "subtitle_line_height": 24,
+            "subtitle_font_weight": 500,
+            "description_font_size": 15,
+            "description_line_height": 22,
+            "description_font_weight": 400,
+            "description_offset": 33,
+            "title_font_size_mobile": 36,
+            "title_line_height_mobile": 44,
+            "title_font_weight_mobile": 500,
+            "subtitle_font_size_mobile": 16,
+            "subtitle_line_height_mobile": 24,
+            "subtitle_font_weight_mobile": 500,
+            "description_font_size_mobile": 15,
+            "description_line_height_mobile": 22,
+            "description_font_weight_mobile": 400,
+            "description_offset_mobile": 33
+          }
+        }
+      },
+      "block_order": [
+        "smk_text_block_CJDAdP"
+      ],
+      "settings": {
+        "show_collection_blocks": true
+      }
+    },
+    "empty_space_HgQr6W": {
+      "type": "empty-space",
+      "settings": {
+        "desktop_height": 40,
+        "mobile_height": 28
+      }
+    },
+    "image_with_text_aAynLM": {
+      "type": "image-with-text",
+      "blocks": {
+        "subheading_jVBtK3": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "Push Up Bra insert",
+            "subheading_size": "h5",
+            "secondary_color": false
+          }
+        },
+        "heading_7bXf9X": {
+          "type": "heading",
+          "settings": {
+            "heading": "Triangle",
+            "heading_size": "h1",
+            "heading_tag": "h2"
+          }
+        },
+        "text_7eiPfx": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Featuring strategically placed padding and a tapered triangle shape, these inserts gently lift and push your breasts upwards and inwards, creating a stunningly natural looking décolletage.</p>",
+            "text_size": "typeset",
+            "secondary_color": false
+          }
+        },
+        "button_dPGdrA": {
+          "type": "button",
+          "settings": {
+            "button_label": "SHOP NOW",
+            "button_link": "shopify://products/triangle-push-up-bra-inserts",
+            "button_size": "small",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "subheading_jVBtK3",
+        "heading_7bXf9X",
+        "text_7eiPfx",
+        "button_dPGdrA"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/honey-cloudz-women-s-accessories-xs-vanilla-sugar-triangle-push-up-bra-inserts-47485998891294.png",
+        "image_position": "center center",
+        "layout": "image_first",
+        "text_box_position": "middle",
+        "text_alignment": "left",
+        "image_ratio": "650px",
+        "enlarge_content": false,
+        "full_width": false,
+        "show_divider": false,
+        "mobile_layout": "image_first",
+        "mobile_text_alignment": "left",
+        "mobile_image_ratio": "auto",
+        "use_custom_colors": false,
+        "colors_button_label": "#ffffff",
+        "colors_button_background": "#1a1b18",
+        "colors_text": "#212326",
+        "colors_background": "#ffffff",
+        "gradient_background": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "empty_space_J4ePpp": {
+      "type": "empty-space",
+      "settings": {
+        "desktop_height": 40,
+        "mobile_height": 28
+      }
+    },
+    "image_banner_Kai8FE": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_TthQMq": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "Before   & After",
+            "heading_size": "h1",
+            "heading_tag": "h2"
+          }
+        },
+        "text_pwbdU6": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Our Teammate Anna Winters Size 32B wearing our Oval Push Ups Size Small</p>",
+            "text_size": "typeset2",
+            "secondary_color": false
+          }
+        },
+        "button_tyKHpb": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Shop Oval Push Ups",
+            "button_link": "shopify://products/ovals-push-up-bra-inserts",
+            "button_size": "medium",
+            "button_style_secondary": true
+          }
+        }
+      },
+      "block_order": [
+        "heading_TthQMq",
+        "text_pwbdU6",
+        "button_tyKHpb"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Untitled_design_13_fb05d17f-d9ea-4dad-b0e3-59290da14708.jpg",
+        "image_position": "center center",
+        "text_box_position": "middle-center",
+        "text_alignment": "center",
+        "image_ratio": "100vh",
+        "show_text_box": false,
+        "full_width": false,
+        "show_divider": false,
+        "mobile_text_alignment": "center",
+        "mobile_image_ratio": "400px",
+        "stack_images_on_mobile": true,
+        "show_text_below": true,
+        "colors_button_label": "#1a1b18",
+        "colors_button_background": "#ffffff",
+        "colors_text": "#ffffff",
+        "colors_overlay": "#000000",
+        "colors_overlay_opacity": 0,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_cF9xXj": {
+      "type": "image-with-text",
+      "blocks": {
+        "subheading_KdNdyP": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "Push Up Bra Insert",
+            "subheading_size": "h5",
+            "secondary_color": false
+          }
+        },
+        "heading_Qakwew": {
+          "type": "heading",
+          "settings": {
+            "heading": "Ovals",
+            "heading_size": "h1",
+            "heading_tag": "h2"
+          }
+        },
+        "text_aBbkFX": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Our Oval push up inserts are perfect for those seeking a dramatic and instant lift. These inserts' graduated padding and firmer feel maximize the boost, creating a fuller, rounder bustline.</p>",
+            "text_size": "typeset",
+            "secondary_color": false
+          }
+        },
+        "button_cUAzjt": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop Now",
+            "button_link": "shopify://products/ovals-push-up-bra-inserts",
+            "button_size": "small",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "subheading_KdNdyP",
+        "heading_Qakwew",
+        "text_aBbkFX",
+        "button_cUAzjt"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Oval_Push_Up.jpg",
+        "image_position": "center center",
+        "layout": "text_first",
+        "text_box_position": "middle",
+        "text_alignment": "left",
+        "image_ratio": "650px",
+        "enlarge_content": false,
+        "full_width": false,
+        "show_divider": false,
+        "mobile_layout": "image_first",
+        "mobile_text_alignment": "left",
+        "mobile_image_ratio": "auto",
+        "use_custom_colors": false,
+        "colors_button_label": "#ffffff",
+        "colors_button_background": "#1a1b18",
+        "colors_text": "#212326",
+        "colors_background": "#ffffff",
+        "gradient_background": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "image_banner_CxgXTd": {
+      "type": "image-banner",
+      "settings": {
+        "image": "shopify://shop_images/Untitled_design_15.jpg",
+        "image_position": "center center",
+        "text_box_position": "bottom-center",
+        "text_alignment": "center",
+        "image_ratio": "100vh",
+        "show_text_box": false,
+        "full_width": false,
+        "show_divider": false,
+        "mobile_text_alignment": "center",
+        "mobile_image_ratio": "400px",
+        "stack_images_on_mobile": true,
+        "show_text_below": false,
+        "colors_button_label": "#1a1b18",
+        "colors_button_background": "#ffffff",
+        "colors_text": "#ffffff",
+        "colors_overlay": "#000000",
+        "colors_overlay_opacity": 0,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "slideshow_VmthcL": {
+      "type": "slideshow",
+      "blocks": {
+        "image_NaMnLa": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/teardrop-non-slip-mastectomy-breast-form-pre-order-383106.webp",
+            "image_position": "center center",
+            "text_box_position": "middle-center",
+            "subheading": "Mastectomy Insert",
+            "subheading_size": "h4",
+            "heading": "Teardrop",
+            "heading_size": "h1",
+            "heading_tag": "h2",
+            "text": "Featuring a symmetrical teardrop shape, this insert provides a fuller breast shape than our ovals. It offers more shaping and a breast replacement look and feel in the upper and lower regions.",
+            "text_size": "typeset",
+            "button_label": "Shop Now",
+            "button_link": "shopify://products/teardrop-mastectomy-bra-inserts",
+            "button_size": "large",
+            "button_style_secondary": false
+          }
+        },
+        "image_QaBWW6": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oval-extra-non-slip-breast-form-pre-order-178893.webp",
+            "image_position": "center center",
+            "text_box_position": "middle-center",
+            "subheading": "Mastectomy Insert",
+            "subheading_size": "h4",
+            "heading": "Oval",
+            "heading_size": "h1",
+            "heading_tag": "h2",
+            "text": "This insert's oval shape complements your body's natural curves, and is beneficial for women who are looking for balanced shaping without wearing a fuller teardrop shape.",
+            "text_size": "typeset",
+            "button_label": "Button label",
+            "button_link": "",
+            "button_size": "medium",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "image_NaMnLa",
+        "image_QaBWW6"
+      ],
+      "disabled": true,
+      "settings": {
+        "slideshow_type": "modern",
+        "text_alignment": "center",
+        "image_ratio": "650px",
+        "autorotate": false,
+        "autorotate_speed": 5,
+        "full_width": true,
+        "mobile_text_alignment": "left",
+        "mobile_image_ratio": "adapt_first",
+        "show_text_below": false,
+        "colors_button_label": "#ffffff",
+        "colors_button_background": "#1a1b18",
+        "colors_text": "#1a1b18",
+        "colors_background": "#ffffff",
+        "colors_overlay": "#ffffff",
+        "colors_overlay_opacity": 92,
+        "colors_navigation_text": "#ffffff",
+        "colors_navigation_background": "#1a1b18",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_comparison_RqcyBA": {
+      "type": "image-comparison",
+      "blocks": {
+        "look_KtGtQw": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/1.png",
+            "title": "",
+            "title_size": "small",
+            "title_position": "start"
+          }
+        },
+        "look_bXPLD6": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/2_25aa6d06-28a9-4956-98fd-1399d405444a.png",
+            "title": "",
+            "title_size": "small",
+            "title_position": "start"
+          }
+        }
+      },
+      "block_order": [
+        "look_KtGtQw",
+        "look_bXPLD6"
+      ],
+      "disabled": true,
+      "settings": {
+        "layout": "horizontal",
+        "image_ratio": "600px",
+        "mobile_image_ratio": "auto",
+        "full_width": false,
+        "show_divider": false,
+        "heading": "Before vs After",
+        "heading_size": "h2",
+        "heading_alignment": "center",
+        "heading_tag": "h2",
+        "colors_line": "#ffffff",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "guarantees_e7fT7f": {
+      "type": "guarantees",
+      "blocks": {
+        "guarantee_KHd4zD": {
+          "type": "guarantee",
+          "settings": {
+            "icon": "heart",
+            "icon_size": "medium",
+            "custom_icon": "",
+            "title": "Lifted & Fuller Bustline",
+            "title_size": "h3",
+            "text": "<p>Experience a noticeable lift and add volume to your bust for a more confident silhouette.</p>"
+          }
+        },
+        "guarantee_V7EEBk": {
+          "type": "guarantee",
+          "settings": {
+            "icon": "heart",
+            "icon_size": "medium",
+            "custom_icon": "",
+            "title": "Enhanced Cleavage",
+            "title_size": "h3",
+            "text": "<p>Create a stunning cleavage for a show-stopping look.</p>"
+          }
+        },
+        "guarantee_rpAb7D": {
+          "type": "guarantee",
+          "settings": {
+            "icon": "heart",
+            "icon_size": "medium",
+            "custom_icon": "",
+            "title": "Discreet Comfort",
+            "title_size": "h3",
+            "text": "<p>Made with lightweight premium foam that holds shape, our inserts are comfortable for everyday wear and soft to the touch. With their thinner-edge design, they blend seamlessly into your bras.</p>"
+          }
+        },
+        "guarantee_iA6Y4c": {
+          "type": "guarantee",
+          "settings": {
+            "icon": "heart",
+            "icon_size": "medium",
+            "custom_icon": "",
+            "title": "Improved Bra Fit",
+            "title_size": "h3",
+            "text": "<p>Push up inserts can fill out empty cups, ensuring your bra fits perfectly and provides proper support.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "guarantee_KHd4zD",
+        "guarantee_V7EEBk",
+        "guarantee_rpAb7D",
+        "guarantee_iA6Y4c"
+      ],
+      "settings": {
+        "layout": "default",
+        "column_alignment": "left",
+        "horizontal_content": true,
+        "full_width": false,
+        "show_divider": false,
+        "heading": "Benefits of Honey Cloudz                      Push-Up Bra Inserts",
+        "heading_size": "h1",
+        "heading_tag": "h2",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "use_custom_colors": false,
+        "colors_icon": "#03ddff",
+        "colors_text": "#1a1b18",
+        "colors_background": "#03ddff",
+        "gradient_background": "linear-gradient(180deg, rgba(255, 211, 226, 1), rgba(168, 255, 251, 1) 100%)",
+        "padding_top": 88,
+        "padding_bottom": 60
+      }
+    },
+    "collapsible_content_DRt4B7": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_Ejx8gY": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Lifted & Fuller Bustline",
+            "row_content": "<p>Experience a noticeable lift and add volume to your bust for a more confident silhouette.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_rpw3jc": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Enhanced Cleavage",
+            "row_content": "<p>Create a stunning cleavage for a show-stopping look.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_gTr48k": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Improved Bra Fit",
+            "row_content": "<p>Push up inserts can fill out empty cups, ensuring your bra fits perfectly and provides proper support.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_EWQ3hD": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Discreet Comfort",
+            "row_content": "<p>Made with lightweight premium foam that holds shape, our inserts are comfortable for everyday wear and soft to the touch. With their thinner-edge design, they blend seamlessly into your bras.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_JC6GwG": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Variety of Styles",
+            "row_content": "<p>Honey Cloudz offers push up bra Inserts in two different styles that offer versatility in clothing options.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_A6cxbc": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Collapsible row",
+            "row_content": "<p>Use collapsible tabs for more detailed information that will help customers make a purchasing decision.</p><p>Ex: Shipping and return policies, size guides, and other common questions.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_Ejx8gY",
+        "collapsible_row_rpw3jc",
+        "collapsible_row_gTr48k",
+        "collapsible_row_EWQ3hD",
+        "collapsible_row_JC6GwG",
+        "collapsible_row_A6cxbc"
+      ],
+      "disabled": true,
+      "settings": {
+        "open_first_collapsible_row": false,
+        "narrow": false,
+        "show_divider": false,
+        "heading": "Benefits of Honey Cloudz Push-Up Bra Inserts",
+        "heading_size": "h2",
+        "heading_alignment": "center",
+        "heading_tag": "h2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "testimonials_g7U4DW": {
+      "type": "testimonials",
+      "blocks": {
+        "testimonial_6YN7Fi": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5",
+            "text": "<p>Love these! They really boost the girls up. I'm post kids and my breasts have lost a lot of volume. I like that these aren't bulky but create lift. They are firm, a little firmer than I like but I can tell it helps with the lifting and keeping the insert shape.</p>",
+            "image": "shopify://shop_images/Screenshot_2025-03-14_123850.jpg",
+            "author": "Molly Gallagher, Atlanta GA"
+          }
+        },
+        "testimonial_K6iARi": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5",
+            "text": "<p>I'm a small b. These maximize what I have to the fullest. I love them. I wore these inside pockets during water sports with zero worry. They didn't budge. Left them in my top for washing and I didn't have to adjust them after. These are the best inserts! Get them now!</p>",
+            "image": "shopify://shop_images/Screenshot_2025-03-14_124127.jpg",
+            "author": "Parker Thompson, Jacksonville FL"
+          }
+        },
+        "testimonial_qe9wjb": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5",
+            "text": "<p>I purchased these on a whim right before vacation. I didn't have time to try them on and just brought the whole box with me. I'm so glad I found them! They give a really nice boost. I would say I look a cup size bigger.  I wore them tubing and swimming and they didn't budge.</p>",
+            "image": "shopify://shop_images/Screenshot_2025-03-14_124228.jpg",
+            "author": "Elizabeth Shaw, Battlecreek MI"
+          }
+        },
+        "testimonial_b4py6q": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5",
+            "text": "<p>Great shaping! Added a good full cup to my bust. I definitely look more full and rounder.</p>",
+            "image": "shopify://shop_images/Screenshot_2025-03-14_124552.jpg",
+            "author": "Kimberly Rodriquez, Brooklyn NY"
+          }
+        },
+        "testimonial_d46Byy": {
+          "type": "testimonial",
+          "disabled": true,
+          "settings": {
+            "icon": "5",
+            "text": "<p>Add customer reviews and testimonials to showcase your store's happy customers.</p>",
+            "author": "Author"
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_6YN7Fi",
+        "testimonial_K6iARi",
+        "testimonial_qe9wjb",
+        "testimonial_b4py6q",
+        "testimonial_d46Byy"
+      ],
+      "settings": {
+        "autorotate": false,
+        "autorotate_speed": 5,
+        "show_divider": false,
+        "heading": "Real Feedback",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "heading_tag": "h2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "blocks": {
+        "image_PGgH8k": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/honey-cloudz-women-s-accessories-xs-vanilla-sugar-triangle-push-up-bra-inserts-47106300936478.png",
+            "image_width": 300,
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_PGgH8k"
+      ],
+      "settings": {
+        "products_per_row": 2,
+        "rows_per_page": 2,
+        "columns_mobile": "2",
+        "pagination": "paginated",
+        "enable_sticky_facet": false,
+        "enable_sorting": false,
+        "enable_viewing": false,
+        "enable_filtering": false,
+        "filter_type": "drawer",
+        "enable_filtering_color_swatches": true,
+        "filtering_color_swatches_add_label": true,
+        "filtering_max_items": 2,
+        "image_ratio": "square",
+        "image_position": "center center",
+        "enable_image_fill": true,
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": true,
+        "show_quick_buy": true,
+        "enable_quick_view": true,
+        "enable_color_swatches": true,
+        "enable_countdown": false,
+        "padding_top": 44,
+        "padding_bottom": 8
+      }
+    },
+    "featured_collection_YDYKFA": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "collection": "honey-cloudz-plus-bra-inserts-collection",
+        "products_to_show": 4,
+        "show_view_all": true,
+        "show_divider": false,
+        "heading": "",
+        "heading_size": "h1",
+        "heading_alignment": "left",
+        "heading_tag": "h2",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "image_ratio": "adapt",
+        "image_position": "center center",
+        "enable_image_fill": true,
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "show_quick_buy": true,
+        "enable_quick_view": true,
+        "enable_color_swatches": true,
+        "enable_countdown": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "empty_space_VbYEbL": {
+      "type": "empty-space",
+      "settings": {
+        "desktop_height": 40,
+        "mobile_height": 28
+      }
+    },
+    "collapsible_content_gM7cWy": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_eWKHXj": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Which Push-Up Bra Insert style is right for me?",
+            "row_content": "<p>Both styles offer amazing lift and support but cater to different preferences. The <a href=\"https://www.honeycloudz.com/products/triangle-push-up-bra-inserts\"><span style=\"text-decoration:underline\">Push Up Triangle</span></a> has a tapered shape and will fit well into halter-style swimsuits, triangle bikini tops, slimmer bralettes, or top styles. While the <a href=\"https://www.honeycloudz.com/products/ovals-push-up-bra-inserts\"><span style=\"text-decoration:underline\">Push Up Oval</span></a> provides an even more dramatic and rounded appearance. The ovals push up is exceptional for bras.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_B8ADGx": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Will these inserts work in any bra?",
+            "row_content": "<p>Our Push-Up Bra Inserts are designed to fit comfortably in most regular bras, and pocketed bras. In addition to bras, they also <a href=\"https://www.honeycloudz.com/collections/swimsuit-inserts\"><span style=\"text-decoration:underline\">work well in swimsuits</span></a> and bra alternatives such as <a href=\"https://www.honeycloudz.com/collections/honey-cloudz-inserts-for-sports-bras\"><span style=\"text-decoration:underline\">sports bras</span></a>, bralettes, dresses, shelf camisoles.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_hNbeGU": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How long do Push-Up Bra Inserts typically last?",
+            "row_content": "<p>The lifespan of your inserts depends on wear frequency and washing. Generally, they should be replaced on average every 6 months, or if they lose their shape / you see the push up effect begin to lessen. </p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_HkrYEK": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How do I wash my Push-Up Bra Inserts?",
+            "row_content": "<p>Both <a href=\"https://www.honeycloudz.com/collections/honey-cloudz-triangle-bra-insert-collection\"><span style=\"text-decoration:underline\">Triangle</span></a> and <a href=\"https://www.honeycloudz.com/collections/ovals\"><span style=\"text-decoration:underline\">Oval inserts</span></a> are machine or hand washable. For best results, place them in <a href=\"https://www.honeycloudz.com/collections/all/products/travel-wash-mesh-bag\"><span style=\"text-decoration:underline\">a mesh laundry bag</span></a> and follow the care instructions provided on the product page to ensure proper cleaning and maintain their shape.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_UUh8wL": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Can I wear these Push Up Inserts without a pocket?",
+            "row_content": "<p>Yes! Because of the exterior grips, they can be worn inside bralettes, swimsuits, dresses, and camisoles as long as they are fitted and have a seam or elastic bust. They are not a stick-on bra and must be worn inside clothing.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_zp9CHX": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Do I need to have something for them to fit and work?",
+            "row_content": "<p>Yes for these 2 styles you do need to have some breast tissue to be able to push it up. If you don't have much of a breast profile but want some breast definition or shaping we recommend our <a href=\"/collections/honey-cloudz-plus-bra-inserts-collection\" title=\"Honey Cloudz Plus+ Bra Inserts Collection\"><strong>Plus Collection.</strong></a></p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_eWKHXj",
+        "collapsible_row_B8ADGx",
+        "collapsible_row_hNbeGU",
+        "collapsible_row_HkrYEK",
+        "collapsible_row_UUh8wL",
+        "collapsible_row_zp9CHX"
+      ],
+      "settings": {
+        "open_first_collapsible_row": false,
+        "narrow": false,
+        "show_divider": false,
+        "heading": "Push Up Bra Insert FAQs",
+        "heading_size": "h2",
+        "heading_alignment": "center",
+        "heading_tag": "h2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "recently-viewed": {
+      "type": "recently-viewed-products",
+      "disabled": true,
+      "settings": {
+        "show_divider": true,
+        "heading": "Recently viewed",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "heading_tag": "h2",
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "image_ratio": "portrait",
+        "image_position": "center center",
+        "enable_image_fill": true,
+        "show_secondary_image": true,
+        "show_vendor": true,
+        "show_rating": true,
+        "show_quick_buy": true,
+        "enable_quick_view": true,
+        "enable_color_swatches": true,
+        "enable_countdown": true,
+        "padding_top": 60,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "smarketly_sections",
+    "empty_space_HgQr6W",
+    "image_with_text_aAynLM",
+    "empty_space_J4ePpp",
+    "image_banner_Kai8FE",
+    "image_with_text_cF9xXj",
+    "image_banner_CxgXTd",
+    "slideshow_VmthcL",
+    "image_comparison_RqcyBA",
+    "guarantees_e7fT7f",
+    "collapsible_content_DRt4B7",
+    "product-grid",
+    "testimonials_g7U4DW",
+    "featured_collection_YDYKFA",
+    "empty_space_VbYEbL",
+    "collapsible_content_gM7cWy",
+    "recently-viewed"
+  ]
+}
